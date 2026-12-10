@@ -1,0 +1,155 @@
+/* General Website Styling */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    background-image: url("../Images/gym-background.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+/* Header */
+
+header {
+    background-color: #111111;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #d71920;
+    font-size: 40px;
+    letter-spacing: 4px;
+}
+
+header p {
+    color: white;
+    letter-spacing: 3px;
+}
+
+/* Navigation */
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e31b23;
+}
+
+/* Main Content */
+
+main {
+    width: 85%;
+    margin: auto;
+}
+
+/* Welcome Section */
+
+.welcome {
+    background-color: rgba(0, 0, 0, 0.88);
+    text-align: center;
+    padding: 60px 25px;
+    margin-top: 30px;
+}
+
+.welcome h2 {
+    color: #e31b23;
+    font-size: 35px;
+}
+
+.welcome p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Membership Button */
+
+.join-button {
+    display: inline-block;
+    background-color: #d71920;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.join-button:hover {
+    background-color: #990f15;
+}
+
+/* Gym Photo */
+
+.gym-photo {
+    background-color: #151515;
+    text-align: center;
+    padding: 30px;
+    margin-top: 25px;
+}
+
+.gym-photo h2 {
+    color: #e31b23;
+}
+
+.gym-photo img {
+    width: 85%;
+    max-width: 750px;
+}
+
+/* Features */
+
+.features {
+    background-color: #111111;
+    padding: 35px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.features h2 {
+    color: #e31b23;
+}
+
+.feature-box {
+    background-color: #292929;
+    padding: 20px;
+    margin: 15px;
+}
+
+.feature-box h3 {
+    color: #e31b23;
+}
+
+/* Mission */
+
+.mission {
+    background-color: #181818;
+    padding: 35px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.mission h2 {
+    color: #e31b23;
+}
+
+/* Footer */
+
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    color: #bbbbbb;
+}
