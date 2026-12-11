@@ -63,6 +63,42 @@
 
     </section>
 
+    <!-- CHAPTER 5: HTML TABLE -->
+
+    <section class="features">
+
+        <h2>MEMBERSHIP COMPARISON</h2>
+
+        <table border="1" cellpadding="10" cellspacing="0" width="100%">
+
+            <tr>
+                <th>Membership</th>
+                <th>Price</th>
+                <th>Benefits</th>
+            </tr>
+
+            <tr>
+                <td>Basic</td>
+                <td>$25/month</td>
+                <td>Gym equipment and weight areas</td>
+            </tr>
+
+            <tr>
+                <td>Premium</td>
+                <td>$40/month</td>
+                <td>Full gym access and group training</td>
+            </tr>
+
+            <tr>
+                <td>Elite</td>
+                <td>$60/month</td>
+                <td>Full access and personal training</td>
+            </tr>
+
+        </table>
+
+    </section>
+
     <section class="gym-photo">
 
         <h2>OUR EQUIPMENT</h2>
@@ -83,11 +119,32 @@
 
     </section>
 
+    <!-- HEALTHY SNACK OPTIONS -->
+
+    <section class="features">
+
+        <h2>HEALTHY SNACK OPTIONS</h2>
+
+        <p>Fuel your workout with healthy snacks available at Obsidian Gym.</p>
+
+        <ul>
+            <li>Protein bars</li>
+            <li>Fresh fruit</li>
+            <li>Greek yogurt</li>
+            <li>Protein shakes</li>
+            <li>Mixed nuts</li>
+        </ul>
+
+    </section>
+
     <section class="features">
 
         <h2>ORDER YOUR MEMBERSHIP</h2>
 
-        <form>
+        <!-- CHAPTER 6: HTML FORM -->
+
+        <form id="membershipForm"
+              onsubmit="return validateMembership()">
 
             <p>Enter your name:</p>
             <input type="text" name="name" required>
@@ -115,14 +172,16 @@
             <input type="checkbox" name="services"
                    value="Personal Training">
             Personal Training
+
             <h2>PERSONAL TRAINING</h2>
 
             <img src="../Images/personal-training.jpg"
-            alt="Personal trainer helping a gym member"
-            width="80%">
- 
+                 alt="Personal trainer helping a gym member"
+                 width="80%">
+
             <p>Our personal trainers help members
             reach their fitness goals.</p>
+
             <br>
 
             <input type="checkbox" name="services"
@@ -149,6 +208,40 @@
     <p>&copy; 2026 Obsidian Gym. All Rights Reserved.</p>
     <p>Strength. Discipline. Results.</p>
 </footer>
+
+<!-- CHAPTER 10: JAVASCRIPT -->
+
+<script>
+
+function validateMembership() {
+
+    var selectedPlan = document.querySelector(
+        'input[name="membership"]:checked'
+    );
+
+    var customerName = document.querySelector(
+        'input[name="name"]'
+    ).value;
+
+    if (selectedPlan == null) {
+
+        alert("Please select a membership plan!");
+
+        return false;
+
+    } else {
+
+        alert("Thank you, " + customerName +
+              "! You selected the " +
+              selectedPlan.value + " membership.");
+
+        return false;
+
+    }
+
+}
+
+</script>
 
 </body>
 </html>
