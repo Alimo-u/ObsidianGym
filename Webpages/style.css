@@ -164,4 +164,19 @@ img {
     margin: 20px auto;
     border-radius: 10px;
 }
+/* Remove dots from navigation */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    list-style-type: none;
+}
+
+/* Keep navigation links in one row */
+nav a {
+    display: inline-block;
+    text-decoration: none;
 }
